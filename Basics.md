@@ -1,6 +1,6 @@
 TrueFalse Game is an application project created by Sampsa Kares for an Object-Oriented Java course in Laurea University of Applied Sciences.
 
-What is TrueFalse?
+**What is TrueFalse?**
 
 The idea of the application is to let the user create a custom quiz with two possible answers, True and False.
 
