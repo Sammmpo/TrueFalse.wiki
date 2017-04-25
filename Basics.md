@@ -1,4 +1,6 @@
-TrueFalse Game is an application project created by Sampsa Kares for an Object-Oriented Java course in Laurea University of Applied Sciences. You can find a screenshot of the GUI in the files folder.
+TrueFalse Game is an application project created by Sampsa Kares for an Object-Oriented Java course in Laurea University of Applied Sciences.
+
+You can find a screenshot of the GUI in the files folder.
 
 **What is TrueFalse?**
 
